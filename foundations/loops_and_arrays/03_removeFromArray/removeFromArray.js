@@ -1,9 +1,10 @@
 const removeFromArray = function(array,...num) {
     
-    function filters(news){
-        return !num.includes(news);
+    function remove(list){
+        return !num.includes(list);
+        
     }
-    return array.filter(filters);
+    return array.filter(list);
 
 
 };
@@ -74,3 +75,5 @@ function honorStudent(student){
     let honored=checker.map(mapping);
     return honored;
 }
+let checker=student.filter(items=>items.score>=50);
+let honored=checker.map(nitems=>nitems.name.toUppercase());
